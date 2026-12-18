@@ -1,0 +1,17 @@
+condition,approach,class,threshold,body_seconds,n_pos_val
+setfit_logistic_head,all_smells,is_subjective,0.015836238239131557,115.9,36
+setfit_logistic_head_with_file,all_smells,is_subjective,0.00853881146177926,115.9,36
+setfit_logistic_head,all_smells,is_ambiguous_adv_adj,0.9942703792835779,122.7,84
+setfit_logistic_head_with_file,all_smells,is_ambiguous_adv_adj,0.014307798515286475,122.7,84
+setfit_logistic_head,all_smells,is_nonverifiable,0.01213831308691322,125.7,66
+setfit_logistic_head_with_file,all_smells,is_nonverifiable,0.9741265170945868,125.7,66
+setfit_logistic_head,all_smells,is_superlative,0.9947306982256783,143.2,13
+setfit_logistic_head_with_file,all_smells,is_superlative,0.018847409300174214,143.2,13
+setfit_logistic_head,all_smells,is_comparative,0.01413340799326715,131.1,18
+setfit_logistic_head_with_file,all_smells,is_comparative,0.01843713762220008,131.1,18
+setfit_logistic_head,all_smells,is_negative,0.6825029611418617,133.7,29
+setfit_logistic_head_with_file,all_smells,is_negative,0.9887948789066843,133.7,29
+setfit_logistic_head,all_smells,is_vague_pron,0.9959257656527833,118.1,49
+setfit_logistic_head_with_file,all_smells,is_vague_pron,0.993090433465979,118.1,49
+setfit_logistic_head,is_smelly,is_smelly,0.9786115495396165,114.2,210
+setfit_logistic_head_with_file,is_smelly,is_smelly,0.9683604350083403,114.2,210
