@@ -1,0 +1,17 @@
+condition,approach,class,threshold,best_epoch,n_pos_val
+finetuned_encoder_linear_head,all_smells,is_subjective,0.11979526787996295,3,36
+finetuned_encoder_linear_head,all_smells,is_ambiguous_adv_adj,0.22111597359180482,2,84
+finetuned_encoder_linear_head,all_smells,is_nonverifiable,0.048136770725250244,3,66
+finetuned_encoder_linear_head,all_smells,is_superlative,0.27457778334617666,3,13
+finetuned_encoder_linear_head,all_smells,is_comparative,0.11372946798801521,5,18
+finetuned_encoder_linear_head,all_smells,is_negative,0.9244989013671902,5,29
+finetuned_encoder_linear_head,all_smells,is_vague_pron,0.13899408340454128,2,49
+finetuned_encoder_linear_head,is_smelly,is_smelly,0.5063167810440063,2,210
+finetuned_encoder_linear_head_with_file,all_smells,is_subjective,0.13206616044044495,2,36
+finetuned_encoder_linear_head_with_file,all_smells,is_ambiguous_adv_adj,0.2458559775352482,2,84
+finetuned_encoder_linear_head_with_file,all_smells,is_nonverifiable,0.08622615367174144,2,66
+finetuned_encoder_linear_head_with_file,all_smells,is_superlative,0.9347798418998717,5,13
+finetuned_encoder_linear_head_with_file,all_smells,is_comparative,0.9911627888679505,4,18
+finetuned_encoder_linear_head_with_file,all_smells,is_negative,0.7066859722137461,3,29
+finetuned_encoder_linear_head_with_file,all_smells,is_vague_pron,0.8613449931144717,3,49
+finetuned_encoder_linear_head_with_file,is_smelly,is_smelly,0.44551032543182373,2,210
